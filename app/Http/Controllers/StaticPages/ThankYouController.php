@@ -9,7 +9,7 @@ class ThankYouController extends Controller
 {
     public function index()
     {
-        return view('static_pages.index');
+        return view('static_pages.contact-us');
     }
 
     public function thankyou()
